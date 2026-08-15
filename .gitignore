@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+# Note: dist/ is included in the repo because it's referenced directly in HTML files
+# and Vercel's static deployment doesn't run build scripts by default
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
